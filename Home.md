@@ -1,1 +1,1 @@
-In diesen Projekt wird in der Programmiersprache "Rust" ein Waldbrand simuliert / realisiert, dies erfolgt in 2D durch ein Grid ( 100 x 100 Felder). Weitergehend stehen Funktionen zum Interaktiven einwirken auf den Verlauf des Feuers zur Verfügung.
+In diesen Projekt wird in der Programmiersprache "Rust" ein Waldbrand simuliert / realisiert, dies erfolgt in 2D durch ein Grid  ( 100 x 100 Felder). Weitergehend stehen Funktionen zum Interaktiven einwirken auf den Verlauf des Feuers zur Verfügung.
